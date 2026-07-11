@@ -17,4 +17,24 @@ public interface SolicitudService {
 
     void eliminar(Long id);
 
+List<Solicitud>
+buscarPorUsuario(Long id);
+
+List<Solicitud>
+buscarPorDonante(Long id);
+
+Solicitud aceptar(Long id);
+
+Solicitud rechazar(Long id);
+
+Solicitud marcarEntrega(Long id);
+
+Solicitud confirmarRecepcion(Long id);
+
+boolean existeSolicitud(
+        Long usuarioId,
+        Long donacionId
+);
+
+
 }

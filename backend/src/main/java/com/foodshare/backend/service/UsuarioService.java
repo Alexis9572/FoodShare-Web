@@ -17,4 +17,9 @@ public interface UsuarioService {
 
     void eliminar(Long id);
 
+Optional<Usuario> login(
+        String correo,
+        String password
+);
+
 }

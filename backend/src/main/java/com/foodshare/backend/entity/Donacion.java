@@ -105,4 +105,17 @@ public class Donacion {
     public void setCategoria(Categoria categoria) {
         this.categoria = categoria;
     }
+    @Transient
+private boolean tieneSolicitudes;
+
+public boolean isTieneSolicitudes() {
+    return tieneSolicitudes;
+}
+
+public void setTieneSolicitudes(
+        boolean tieneSolicitudes
+) {
+    this.tieneSolicitudes =
+            tieneSolicitudes;
+}
 }

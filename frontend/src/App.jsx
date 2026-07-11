@@ -1,17 +1,28 @@
+import { BrowserRouter } from "react-router-dom";
+
+import Navbar from "./components/Navbar/Navbar";
+import Footer from "./components/Footer/Footer";
+import AppRoutes from "./routes/AppRoutes";
+
+
 function App() {
-  return (
-    <div className="container mt-5">
 
-      <h1 className="text-center text-success">
-        🍎 FoodShare Huancayo
-      </h1>
+    return (
 
-      <p className="text-center">
-        Plataforma de donación de alimentos
-      </p>
+        <BrowserRouter>
 
-    </div>
-  )
+            <Navbar />
+
+            <AppRoutes />
+
+            <Footer />
+
+        </BrowserRouter>
+
+        
+
+    );
+
 }
 
-export default App
+export default App;

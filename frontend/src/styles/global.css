@@ -1,0 +1,17 @@
+
+body{
+
+    margin:0;
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:linear-gradient(
+        180deg,
+        #eef7f1 0%,
+        #ffffff 40%,
+        #f7f9fc 100%
+    );
+
+    color:var(--text);
+
+}

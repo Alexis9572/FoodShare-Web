@@ -4,6 +4,7 @@ public enum EstadoSolicitud {
 
     PENDIENTE,
     ACEPTADA,
-    RECHAZADA
+    RECHAZADA,
+    CONFIRMADA
 
 }

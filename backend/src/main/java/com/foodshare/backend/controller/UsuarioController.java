@@ -36,4 +36,21 @@ public class UsuarioController {
     public void eliminar(@PathVariable Long id) {
         usuarioService.eliminar(id);
     }
+@PostMapping("/login")
+public Usuario login(
+        @RequestBody Usuario usuario
+) {
+
+    return usuarioService
+            .login(
+                    usuario.getCorreo(),
+                    usuario.getPassword()
+            )
+            .orElseThrow(() ->
+                    new RuntimeException(
+                            "Credenciales incorrectas"
+                    )
+            );
+
+}
 }

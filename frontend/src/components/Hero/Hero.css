@@ -1,0 +1,85 @@
+.hero{
+
+    padding:90px 0;
+
+}
+
+.hero h1{
+
+    font-size:3.4rem;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    margin:20px 0;
+
+}
+
+.hero p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+
+}
+
+.hero-badge{
+
+    display:inline-block;
+
+    background:#d1fae5;
+
+    color:#198754;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+
+.hero-buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.hero-img{
+
+    width:100%;
+
+    max-width:1000px;
+
+    animation:float 5s infinite ease-in-out;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}

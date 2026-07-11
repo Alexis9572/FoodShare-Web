@@ -16,4 +16,6 @@ public interface DonacionService {
     Donacion actualizar(Long id, Donacion donacion);
 
     void eliminar(Long id);
+
+    List<Donacion> buscarPorUsuario(Long id);
 }

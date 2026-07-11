@@ -52,4 +52,17 @@ public class UsuarioServiceImpl implements UsuarioService {
     public void eliminar(Long id) {
         usuarioRepository.deleteById(id);
     }
+    @Override
+public Optional<Usuario> login(
+        String correo,
+        String password
+) {
+
+    return usuarioRepository
+            .findByCorreoAndPassword(
+                    correo,
+                    password
+            );
+
+}
 }

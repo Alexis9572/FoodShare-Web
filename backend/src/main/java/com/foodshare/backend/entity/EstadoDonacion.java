@@ -4,6 +4,7 @@ public enum EstadoDonacion {
 
     DISPONIBLE,
     RESERVADA,
+    EN_ENTREGA,
     ENTREGADA
 
 }
